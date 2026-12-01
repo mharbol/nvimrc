@@ -13,7 +13,7 @@ ls.add_snippets("all", {
 
 ls.add_snippets("lua", {
     ls.parser.parse_snippet("lf", "local ${1:func_name} = function($2)\n\t$0\nend"),                                        -- local function
-    ls.parser.parse_snippet("parse", "ls.parser.parse_snippet(\"${1:name}\", \"${2:snippet_code}\"), -- ${3:description}"), -- make a new VSc*** style snippet
+    ls.parser.parse_snippet("psnip", "ls.parser.parse_snippet(\"${1:name}\", \"${2:snippet_code}\"), -- ${3:description}"), -- make a new VSc*** style snippet
     ls.parser.parse_snippet("var", "local ${1:var_name} = ${2:value}"),                                                     -- local variable
     s('req', fmt("local {} = require('{}')", { i(1, "default"), rep(1) })),                                                 -- name the require the same
 })
