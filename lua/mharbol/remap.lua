@@ -1,4 +1,3 @@
-
 vim.keymap.set("n", "<leader>pv", vim.cmd.Ex)
 
 -- Remaps for moving blocks up and down in visual mode
@@ -22,3 +21,8 @@ vim.keymap.set("n", "<S-Right>", "<C-w>l")
 vim.keymap.set("n", "<S-Left>", "<C-w>h")
 vim.keymap.set("n", "<S-Up>", "<C-w>k")
 vim.keymap.set("n", "<S-Down>", "<C-w>j")
+
+-- set spell
+vim.keymap.set("n", "<leader>s", function()
+    vim.wo.spell = not vim.wo.spell
+end)
